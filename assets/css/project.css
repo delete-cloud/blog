@@ -1,4 +1,4 @@
-// Round avatar in hero media and navbar logo.
+/* Round avatar in hero media and navbar logo. */
 .td-landing-hero__media {
   border-radius: 50%;
   overflow: hidden;
@@ -9,8 +9,8 @@
   border-radius: 50%;
 }
 
-// Wordmark: solid-colour brand in the UI face instead of the gradient
-// display face (Chakra Petch with a blue-to-copper text clip).
+/* Wordmark: solid-colour brand in the UI face instead of the gradient
+   display face (Chakra Petch with a blue-to-copper text clip). */
 .td-site-header .td-nav-title {
   background: none;
   color: var(--bs-emphasis-color);
@@ -20,17 +20,17 @@
   -webkit-text-fill-color: currentColor;
 }
 
-// Keep the footline inside the first viewport on plain (non-shell) pages:
-// the sticky navbar takes 50px in normal flow, so the outer wrapper gets
-// the rest of the viewport instead of a full 100vh that pushed the
-// footline one navbar-height below the fold.
+/* Keep the footline inside the first viewport on plain (non-shell) pages:
+   the sticky navbar takes 50px in normal flow, so the outer wrapper gets
+   the rest of the viewport instead of a full 100vh that pushed the
+   footline one navbar-height below the fold. */
 .td-default.td-outer {
   min-height: calc(100vh - 50px);
   min-height: calc(100dvh - 50px);
 }
 
-// Simple content pages rendered by layouts/section.html (About, Links):
-// a readable column centred between the navbar and the footline.
+/* Simple content pages rendered by layouts/section.html (About, Links):
+   a readable column centred between the navbar and the footline. */
 .td-plain-article {
   width: 100%;
   max-width: 800px;
@@ -38,7 +38,7 @@
   padding: clamp(2rem, 4vw, 2.75rem) clamp(1.25rem, 4vw, 2.5rem) 3rem;
 }
 
-// Contact / social icon rows on plain pages.
+/* Contact / social icon rows on plain pages. */
 .td-social-links {
   display: flex;
   flex-wrap: wrap;
@@ -46,8 +46,8 @@
   font-size: 1.4rem;
 }
 
-// Stretch the landing across the leftover space so the hero can center its
-// content between the navbar and the footline.
+/* Stretch the landing across the leftover space so the hero can center its
+   content between the navbar and the footline. */
 .td-home .td-main {
   display: flex;
   flex-direction: column;
@@ -65,7 +65,7 @@
   padding: clamp(32px, 6vh, 64px) 0;
 }
 
-// Tighter vertical rhythm inside the compact hero.
+/* Tighter vertical rhythm inside the compact hero. */
 .td-home .td-landing-hero__eyebrow {
   margin-bottom: 16px;
 }
@@ -90,8 +90,8 @@
   padding-block: 8px;
 }
 
-// A CC license already covers content rights; the stock "All Rights
-// Reserved" string would contradict it, so hide it.
+/* A CC license already covers content rights; the stock "All Rights
+   Reserved" string would contradict it, so hide it. */
 .td-footer__all_rights_reserved {
   display: none;
 }

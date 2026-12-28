@@ -15,7 +15,7 @@ concurrency:
 
 env:
   GO_VERSION: stable
-  HUGO_VERSION: "0.168.0"
+  HUGO_VERSION: "0.173.2"
   GOWORK: off
   HUGO_MODULE_WORKSPACE: off
   HUGO_CACHEDIR: ${{ github.workspace }}/.hugo_cache

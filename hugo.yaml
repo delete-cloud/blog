@@ -107,5 +107,4 @@ module:
   imports:
     - path: github.com/pgsty/oink
   hugoVersion:
-    extended: true
-    min: 0.166.0
+    min: 0.170.0
