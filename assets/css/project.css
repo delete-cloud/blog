@@ -95,3 +95,111 @@
 .td-footer__all_rights_reserved {
   display: none;
 }
+
+/* A portrait photo at full column width is taller than a laptop viewport;
+   cap it so the whole picture can be seen at once. */
+.td-content img.td-image {
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: 80vh;
+  margin-inline: auto;
+}
+
+/* ------------------------------------------------------------- mobile */
+
+/* The theme drops the hero media at this width; keep a small avatar above
+   the copy instead, aligned with the title. */
+@media (max-width: 900px) {
+  .td-home .td-landing-hero--with-media > .td-site-container {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 24px;
+  }
+
+  .td-home .td-landing-hero__media {
+    display: block;
+    order: -1;
+    width: 96px;
+    transform: none;
+  }
+
+  /* Cancel the first icon's own 0.45em margin so the row lines up with the
+     title and the buttons. */
+  .td-home .td-landing-hero__social {
+    margin-inline-start: -0.45em;
+  }
+}
+
+/* Drawer-width tier, same breakpoint as the theme's phone navbar. */
+@media (max-width: 767.98px) {
+  /* One 16px gutter for navbar, hero, plain pages and footline. The navbar's
+     end padding is smaller because its last button carries 10px of its own. */
+  .td-home .td-landing-hero > .td-site-container {
+    padding-inline: 16px;
+  }
+
+  .td-site-header .td-site-container,
+  .td-shell-chrome .td-site-header .td-site-container {
+    padding-inline: 16px 6px;
+  }
+
+  .td-default.td-outer {
+    padding-inline: 0;
+  }
+
+  .td-plain-article {
+    padding-inline: 16px;
+  }
+
+  /* Navbar: 36x44 targets, glyph sizes unchanged. Wider ones would close the
+     gap that separates the menu from the utilities. */
+  .td-site-header .td-nav-links {
+    gap: 0;
+  }
+
+  .td-site-header .nav-link:has(> i),
+  .td-site-header .td-nav-util,
+  .td-site-header .td-nav-search-box {
+    flex: 0 0 36px;
+    width: 36px;
+    min-width: 36px;
+    height: 44px;
+    min-height: 44px;
+    justify-content: center;
+    padding: 0;
+  }
+
+  .td-site-header .td-nav-brand {
+    margin-inline-start: -11px;
+    padding: 11px;
+  }
+
+  /* Footline utilities: 40x40 targets; the negative margin absorbs most of
+     the extra height so the bar stays compact. */
+  .td-shell-footline__right {
+    margin-block: -6px;
+  }
+
+  .td-shell-footline__right > .td-shell-iconbtn,
+  .td-shell-footline__right .td-shell-keyboard > .td-shell-iconbtn,
+  .td-shell-footline__right .td-shell-footline__theme > .td-shell-iconbtn,
+  .td-shell-footline .td-language-selector--menu > .td-language-selector__trigger {
+    width: 40px;
+    height: 40px;
+  }
+
+  /* Social icons: grow the hit area without moving the glyphs. */
+  .td-landing-hero__social a,
+  .td-social-links a {
+    position: relative;
+  }
+
+  .td-landing-hero__social a::after,
+  .td-social-links a::after {
+    position: absolute;
+    inset: -8px;
+    content: '';
+  }
+}
